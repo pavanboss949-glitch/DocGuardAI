@@ -1,0 +1,9 @@
+document_id,document_type,ocr_valid,expiry_valid,qr_or_signature_valid,field_consistent,image_quality,visual_risk,face_match,risk_level
+DOC-001,Passport,yes,yes,not_checked,yes,good,low,not_checked,MEDIUM
+DOC-002,Passport,yes,yes,not_checked,yes,good,low,not_checked,MEDIUM
+DOC-003,Passport,yes,yes,not_checked,no,good,low,not_checked,MEDIUM
+DOC-004,Aadhaar,yes,yes,yes,yes,fair,low,not_checked,LOW
+DOC-005,Aadhaar,yes,yes,yes,no,fair,low,not_checked,MEDIUM
+DOC-006,PAN,yes,yes,yes,yes,good,low,not_checked,LOW
+DOC-007,PAN,yes,yes,yes,no,good,low,not_checked,MEDIUM
+DOC-008,Passport,no,yes,not_checked,yes,fair,low,not_checked,LOW
